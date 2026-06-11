@@ -1,0 +1,39 @@
+.padre{
+    background-color: red;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: auto 2fr auto;
+    grid-template-rows: 1fr 5fr 1fr;
+    grid-template-areas:"tit tit tit"
+                        "car1 carr car2"
+                        "pie pie pie";
+}   
+.tit{
+    background-color: blueviolet;
+    grid-area: tit;
+    padding: 10px;
+}
+.menu{
+    background-color: darkgreen;
+    grid-area: menu;
+}
+.car1{
+    background-color: deeppink;
+    grid-area: car1;
+}
+.car1 button{
+    width: 100%;
+    margin-bottom: 0.75rem;
+}
+.car2{
+    background-color: rgb(0, 4, 247);
+    grid-area: car2;
+}
+.carr{
+    background-color: rgb(251, 255, 0);
+    grid-area: carr;
+}
+.pie{
+    background-color: rgb(67, 255, 20);
+    grid-area: pie;
+}
